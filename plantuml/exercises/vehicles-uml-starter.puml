@@ -46,4 +46,3 @@ Car        <|-- ElectricCar
 Chargeable <|.. ElectricCar
 
 @enduml
-@enduml
