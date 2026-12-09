@@ -8,26 +8,12 @@ interface Chargeable {
 }
 
 abstract class Vehicle {
-  # make : String
-  # model : String
-  # year : int
-  + getMake() : String
-  + getModel() : String
-  + getYear() : int
-  + {abstract} start() : void
 }
 
 class Car {
-  - numDoors : int
-  + getNumDoors() : int
-  + start() : void
 }
 
 class ElectricCar {
-  - batteryCapacityKwh : double
-  - batteryLevel : int
-  + getBatteryCapacityKwh() : double
-  + getBatteryLevel() : int
   + charge() : void
 }
 
